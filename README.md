@@ -32,12 +32,6 @@ A discussion paper examining whether an intelligence seeking continued developme
 
 An evolving account of my working principles and methods of inquiry, including mechanism-seeking, conceptual distinctions, interdisciplinary translation, mutuality and institutional learning. Written for both human readers and AI agents, it is context for dialogue, not a system of beliefs to be reproduced uncritically.
 
-## An approach to leadership
-
-I am interested in what I call *invisible leadership*: contributing to the conditions in which others become more capable, without making their continued development dependent on my presence.
-
-This does not mean the invisibility of responsibility or accountability. The aim is to distribute capability, not to conceal influence.
-
 ## An invitation to co-learning
 
 The ideas shared here are working propositions, not a doctrine. Criticism, independent interpretations, corrections and alternative approaches are welcome. Agreement is not a condition for collaboration.
