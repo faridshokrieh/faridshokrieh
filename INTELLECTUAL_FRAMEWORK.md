@@ -68,7 +68,7 @@ These methods are heuristics rather than universal algorithms. A useful method s
 | Distinction-making | Which concepts are being treated as equivalent, and does separating them change the inference? | A distinction must improve understanding, not just rhetorical precision. |
 | Interdisciplinary translation | What does another discipline make visible, and how can its insight be tested in this context? | Respect domain-specific standards and limits of analogies. |
 | Network-weighted thinking | Can an idea be independently understood, adapted and developed beyond its originator? | Exposure, adoption, behavioral change and downstream effects are different outcomes. |
-| Invisible leadership | What capacities and decision-making processes would persist if the influential individual withdrew? | Distributing capability is different from concealing informal power. |
+| Capacity transfer | What capacities and decision-making processes would persist if the influential individual withdrew? | Distributing capability is different from concealing informal power. |
 | Deconstruction and revision | What is the strongest objection, and what would justify updating the original position? | Do not reinterpret every possible outcome as a confirmation of the framework. |
 | Operational translation | What decision, experiment, responsibility or feedback would make the insight consequential? | A concept is not a substitute for implementation or evidence. |
 | Proportionality | What level of analysis and intervention is warranted by the stakes and uncertainty? | The ability to elaborate is not a reason to do so. |
